@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net472</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+	</PropertyGroup>
+	<ItemGroup>
+		<!-- 金蝶核心DLL引用，实际开发时从金蝶安装目录复制 -->
+		<Reference Include="Kingdee.BOS.Core">
+			<HintPath>lib\Kingdee.BOS.Core.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="Kingdee.BOS.App">
+			<HintPath>lib\Kingdee.BOS.App.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="Kingdee.BOS.Orm">
+			<HintPath>lib\Kingdee.BOS.Orm.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+	</ItemGroup>
+</Project>
